@@ -80,11 +80,11 @@
 ----
 
 ### Trouble Shooting
-- <a href="">WEB</a> </li>
-- <a href="">iOS</a> </li>
+- <a href="">🕸 WEB</a> </li>
+- <a href="">🍎 iOS</a> </li>
 
 ----
 
 ### 학습 정리
-- <a href="">WEB</a> </li>
-- <a href="">iOS</a> </li>
+- <a href="">🕸 WEB</a> </li>
+- <a href="">🍎 iOS</a> </li>
