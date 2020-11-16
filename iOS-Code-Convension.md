@@ -28,7 +28,7 @@ func collectionView(_ collectionView: UICollectionView,
 - Delegate
 
 ### 주석
-- `MARK: `
+- `MARK: ` VS `MARK: -` 
 - `TODO:`
 - `FIXME:`
 
