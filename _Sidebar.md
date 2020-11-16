@@ -19,7 +19,9 @@
 
 ### 🙉 Team Rules
 [Ground Rules](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Ground-rules)
+
 [Branch Strategy]()
+
 [Commit Message]()
 
 <details>
