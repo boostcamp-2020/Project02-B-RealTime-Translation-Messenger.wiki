@@ -1,1 +1,1 @@
-### Copyright © 2020 Boostcamp &emsp; []() 
+### Copyright © 2020 Boostcamp //Project02-B &emsp; []() 
