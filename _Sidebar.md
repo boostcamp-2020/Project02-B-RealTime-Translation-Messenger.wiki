@@ -43,15 +43,12 @@
 ----
 
 ### 기술 스택
-<details>
-  <summary>기술 스택</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="">WEB 사용기술</a> </li>
-      <li> <a href="">iOS 사용기술</a> </li>
-    </ul>
-  </div>
-</details>
+<div markdown="1">
+  <ul>
+    <li> <a href="">WEB 사용기술</a> </li>
+    <li> <a href="">iOS 사용기술</a> </li>
+  </ul>
+</div>
 
 ----
 
