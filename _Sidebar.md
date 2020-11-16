@@ -73,7 +73,7 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">회의록</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/11.16(%EC%9B%94)-%ED%9A%8C%EC%9D%98">11/16(월) 회의록</a> </li>
     </ul>
   </div>
 </details>
