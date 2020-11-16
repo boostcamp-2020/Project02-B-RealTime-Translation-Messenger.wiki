@@ -3,55 +3,51 @@
 
 ----
 
-  ### 기획서 
-<details>
-  <summary>🍎 iOS</summary>
-    <div markdown="1">
-       <ul>
-         <li> <a href="">iOS</a> </li>
-       </ul>
-    </div>
-</details>
-<details>
-  <summary>🕸 WEB</summary>
-    <div markdown="1">
-       <ul>
-         <li> <a href="">WEB</a> </li>
-       </ul>
-    </div>
-</details>
+### 📌 기획서
+<div markdown="1">
+   <ul>
+      <li> <a href="">🍎 iOS</a> </li>
+   </ul>
+</div>
+<div markdown="1">
+   <ul>
+      <li> <a href="">🕸 WEB</a> </li>
+   </ul>
+</div>
       
 ----
 
-### 📃 Documents
-- [API 명세서]()
-- [DB 명세서]()
-- [Actions]()
-
-----
-
-<details>
-  <summary>기술 스택</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="">iOS 사용기술</a> </li>
-      <li> <a href="">WEB 사용기술</a> </li>
-    </ul>
-  </div>
-</details>
-
-----
-
-### Team Rules 🙉
-[Ground Rules](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Ground-rules)  
-[Branch Strategy]()  
+### 🙉 Team Rules
+[Ground Rules](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Ground-rules)
+[Branch Strategy]()
 [Commit Message]()
+
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
     <ul>
       <li> <a href="">iOS Convention</a> </li>
       <li> <a href="">WEB Convention</a> </li>
+    </ul>
+  </div>
+</details>
+
+----
+
+### 📃 Documents
+- [API 명세서]()
+- [DB 명세서]()
+- [Git Actions]()
+
+----
+
+### 기술 스택
+<details>
+  <summary>기술 스택</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">iOS 사용기술</a> </li>
+      <li> <a href="">WEB 사용기술</a> </li>
     </ul>
   </div>
 </details>
