@@ -22,7 +22,7 @@
 
 [Branch Strategy](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Branch-Strategy)
 
-[Commit Message]()
+[Commit Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Commit-Convention)
 
 <details>
   <summary>Code Convention</summary>
