@@ -18,10 +18,10 @@
 ----
 
 ### 🙉 Team Rules
-[Ground Rules](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Ground-rules)
-[Branch Strategy](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Branch-Strategy)
-[Commit Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Commit-Convention)
-[PR Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/PR-Convention)
+[Ground Rules](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Ground-rules) <br>
+[Branch Strategy](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Branch-Strategy) <br>
+[Commit Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Commit-Convention) <br>
+[PR Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/PR-Convention) <br>
 
 <details>
   <summary>Code Convention</summary>
