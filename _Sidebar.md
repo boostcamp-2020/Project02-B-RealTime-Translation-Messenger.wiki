@@ -6,12 +6,12 @@
 ### 📌 기획서
 <div markdown="1">
    <ul>
-      <li> <a href="">🍎 iOS</a> </li>
+      <li> <a href="">🕸 WEB</a> </li>
    </ul>
 </div>
 <div markdown="1">
    <ul>
-      <li> <a href="">🕸 WEB</a> </li>
+      <li> <a href="">🍎 iOS</a> </li>
    </ul>
 </div>
       
@@ -47,8 +47,8 @@
   <summary>기술 스택</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">iOS 사용기술</a> </li>
       <li> <a href="">WEB 사용기술</a> </li>
+      <li> <a href="">iOS 사용기술</a> </li>
     </ul>
   </div>
 </details>
@@ -80,11 +80,11 @@
 ----
 
 ### Trouble Shooting
-- <a href="">iOS</a> </li>
 - <a href="">WEB</a> </li>
+- <a href="">iOS</a> </li>
 
 ----
 
 ### 학습 정리
-- <a href="">iOS</a> </li>
 - <a href="">WEB</a> </li>
+- <a href="">iOS</a> </li>
