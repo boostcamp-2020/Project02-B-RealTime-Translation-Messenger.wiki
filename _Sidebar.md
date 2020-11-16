@@ -24,6 +24,8 @@
 
 [Commit Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Commit-Convention)
 
+[PR Convention](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/PR-Convention)
+
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
