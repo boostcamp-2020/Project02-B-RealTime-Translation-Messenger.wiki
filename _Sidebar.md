@@ -1,4 +1,4 @@
-### Project02-B
+### [Project02-B]
 [개요](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger)
 
 ----
