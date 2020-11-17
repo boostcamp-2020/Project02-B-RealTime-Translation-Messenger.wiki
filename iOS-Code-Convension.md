@@ -28,9 +28,9 @@ func collectionView(_ collectionView: UICollectionView,
 - Delegate
 
 ### 주석
-- `MARK: ` VS `MARK: -` 
-- `TODO:`
-- `FIXME:`
+- `MARK: -` : 가독성을 위해 코드가 200줄 이상 등의 긴 ViewController에만 적용.
+- `TODO:` : 해야 할 일 / 개발 해야 할 것들 기록.
+- `FIXME:` : 고쳐야할 버그 작성.
 
 ### File
 - Extension 파일 분리
