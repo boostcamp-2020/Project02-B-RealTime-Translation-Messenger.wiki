@@ -28,7 +28,7 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/iOS-Code-Convension">iOS Convention</a> </li>
-      <li> <a href="">WEB Convention</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Web-Code-Convention">WEB Convention</a> </li>
     </ul>
   </div>
 </details>
