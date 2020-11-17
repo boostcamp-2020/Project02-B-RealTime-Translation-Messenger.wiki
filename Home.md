@@ -28,7 +28,7 @@ iOS APP 2 <br>
 회의의 주제는 어떤 것이든 무방합니다.
 회의를 진행하면 항상 회의록을 남깁니다.
 
-| WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 피어세션 |
+| WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 주간회고 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 1 | [11/16](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY1-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 11/18 | 11/19 | 11/20 | 11/21 | []() |
 | 2 | 11/23 | 11/24 | 11/25 | 11/26 | 11/27 | 11/28 | []() |
