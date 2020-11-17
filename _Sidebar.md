@@ -14,7 +14,12 @@
       <li> <a href="">🍎 iOS</a> </li>
    </ul>
 </div>
-      
+<div markdown="1">
+   <ul>
+      <li> <a href="https://docs.google.com/spreadsheets/d/1GQUtdBVnWQPgDsPdKJp3z4l_7DH3x78mT5Fq6ZyTvVI/edit#gid=0">💥 BackLog</a> </li>
+   </ul>
+</div>
+
 ----
 
 ### 🙉 Team Rules
