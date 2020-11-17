@@ -8,7 +8,9 @@
 - API Web part와 논의
 - 유저 시나리오 모두 작성 (그림)
 - 앱 전체 와이어 프레임 작성
-<img src="https://user-images.githubusercontent.com/68672528/99366261-b5fb9c00-28fb-11eb-9512-c7ea5992926c.PNG" width="350" height="500"> <br>
+<br>
+<img src="https://user-images.githubusercontent.com/68672528/99366261-b5fb9c00-28fb-11eb-9512-c7ea5992926c.PNG" width="350" height="500"> 
+<br>
 
 
 ### WEB 개별 회의
