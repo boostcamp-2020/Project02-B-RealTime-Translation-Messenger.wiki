@@ -7,7 +7,7 @@ iOS APP 2 <br>
 |  🕸 WEB  |  🕸 WEB  |  🕸 WEB  |  🍎 iOS  |  🍎 iOS  |
 | :------------: | :------------: | :------------: | :------------: | :------------: |
 |  ![](https://media0.giphy.com/media/lqMg6hf8Mie9cvsrmi/giphy.gif?cid=ecf05e479nfqvz5ni655bqbdb5agtzvb471t33hfwxuwx01d&rid=giphy.gif)  |  ![](https://media.giphy.com/media/VbKLOdvCxBFNZpYvhL/giphy.gif)  |  ![](https://media4.giphy.com/media/YrZH2QxktEcTOtGwqL/giphy.gif)  |  ![](https://media.giphy.com/media/XbgzkpzueQjzepnhLy/giphy.gif)  |  ![](https://media.giphy.com/media/SwyTq2jJxc9im6BYnN/giphy.gif)  |
-|  `J012` 공태경  |  `J046`김예진  |  `J212` 하이현  |  `S026` 송민관  |  `S037` 윤병휘  |
+|  `J012` [공태경](https://github.com/Taeg92)  |  `J046` [김예진](https://github.com/johnyejin)  |  `J212` [하이현](https://github.com/hyh1016)  |  `S026` [송민관](https://github.com/Minkwan-Song)  |  `S037` [윤병휘](https://github.com/ByoungHwi)  |
 <br>
 
 ## 📅 데일리 스크럼
