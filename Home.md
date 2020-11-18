@@ -16,7 +16,7 @@ iOS APP 2 <br>
 데일리 스크럼을 통해서 <b>현재 상태를 서로 공유하고 보완할 방법</b>을 찾습니다.
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 피어세션 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 1 | 11/16 | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/18 | 11/19 | 11/20 | 11/21 | []() |
+| 1 | 11/16 | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11/18](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/19 | 11/20 | 11/21 | []() |
 | 2 | 11/23 | 11/24 | 11/25 | 11/26 | 11/27 | 11/28 | []() |
 | 3 | 11/30 | 12/1 | 12/2 | 12/3 | 12/4 | 12/5 | []() |
 | 4 | 12/7 | 12/8 | 12/9 | 12/10 | 12/11 | 12/12 | []() |
