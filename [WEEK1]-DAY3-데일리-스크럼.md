@@ -17,8 +17,8 @@
 - Prototype 제작
 
 #### Web
-- GraphQL 학습
-- prisma 학습
+- GraphQL & prisma & typescript 학습
+- eslint & prettier 설정
 - prisma 연동
 - (시간이 된다면) 서버 배포
 
