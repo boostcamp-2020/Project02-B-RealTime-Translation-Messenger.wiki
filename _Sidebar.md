@@ -11,7 +11,7 @@
 </div>
 <div markdown="1">
    <ul>
-      <li> <a href="">🍎 iOS</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/iOS-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">🍎 iOS</a> </li>
    </ul>
 </div>
 <div markdown="1">
