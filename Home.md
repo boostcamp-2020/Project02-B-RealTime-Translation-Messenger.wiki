@@ -30,7 +30,7 @@ iOS APP 2 <br>
 
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 주간회고 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 1 | [11/16](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY1-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 11/18 | 11/19 | 11/20 | 11/21 | []() |
+| 1 | [11/16](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY1-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/18](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 11/19 | 11/20 | 11/21 | []() |
 | 2 | 11/23 | 11/24 | 11/25 | 11/26 | 11/27 | 11/28 | []() |
 | 3 | 11/30 | 12/1 | 12/2 | 12/3 | 12/4 | 12/5 | []() |
 | 4 | 12/7 | 12/8 | 12/9 | 12/10 | 12/11 | 12/12 | []() |
