@@ -1,4 +1,7 @@
 ### [Project02-B]
+
+[Home](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki)
+
 [개요](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger)
 
 ----
