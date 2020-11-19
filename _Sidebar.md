@@ -78,6 +78,7 @@
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY1-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/16(월) 회의록</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/17(화) 회의록</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/18(수) 회의록</a> </li>
     </ul>
   </div>
 </details>
