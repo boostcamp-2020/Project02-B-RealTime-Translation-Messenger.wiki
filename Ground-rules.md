@@ -1,4 +1,4 @@
-# [Madagascar] Ground rule
+# Team Madagascar Ground rule
 
 ### [팀이름] 10계명 🔟
 1. 일하라고 눈치주지 않기, 일 더한다고 눈치주지 않기.
