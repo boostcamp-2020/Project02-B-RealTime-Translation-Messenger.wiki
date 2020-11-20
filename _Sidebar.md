@@ -73,8 +73,6 @@
   </div>
 </details>
 
-----
-
 ### 회의록
 <details>
   <summary><b>Week 1</b></summary>
