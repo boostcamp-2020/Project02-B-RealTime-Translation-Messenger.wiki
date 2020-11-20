@@ -65,10 +65,11 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
+
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/17(화) 데일리 스크럼</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/18(수) 데일리 스크럼</a> </li>
-<li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/19(목) 데일리 스크럼</a> </li>
-<li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/20(금) 데일리 스크럼</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/19(목) 데일리 스크럼</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/20(금) 데일리 스크럼</a> </li>
 
     </ul>
   </div>
