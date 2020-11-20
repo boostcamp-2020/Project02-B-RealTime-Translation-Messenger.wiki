@@ -1,4 +1,4 @@
-### [Project02-B]
+### Team Madagascar
 
 [Home](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki)
 
