@@ -14,9 +14,10 @@
 <br>
 
 ## 📅 데일리 스크럼
-<b>애자일 방법론</b>을 도입하고 있습니다.  
-매일 아침 15분간 <b>데일리 스크럼</b>시간을 갖습니다.  
-데일리 스크럼을 통해서 <b>현재 상태를 서로 공유하고 보완할 방법</b>을 찾습니다.
+> <b>애자일 방법론</b>을 도입하고 있습니다. <br>
+> 매일 아침 15분간 <b>데일리 스크럼</b>시간을 갖습니다. <br>
+> 데일리 스크럼을 통해서 <b>현재 상태를 서로 공유하고 보완할 방법</b>을 찾습니다. <br>
+
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 피어세션 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 1 | 11/16 | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11/18](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11/19](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11/20](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/21 | []() |
@@ -27,9 +28,9 @@
 <br>
  
 ## 🗓 회의록
-작업중 의견 취합이 필요한 경우 언제든 회의를 진행합니다.
-회의의 주제는 어떤 것이든 무방합니다.
-회의를 진행하면 항상 회의록을 남깁니다.
+> 작업중 의견 취합이 필요한 경우 언제든 회의를 진행합니다. <br>
+> 회의의 주제는 어떤 것이든 무방합니다. <br>
+> 회의를 진행하면 항상 회의록을 남깁니다. <br>
 
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 주간 회고 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
