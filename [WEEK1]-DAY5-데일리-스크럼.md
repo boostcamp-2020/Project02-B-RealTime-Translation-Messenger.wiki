@@ -13,7 +13,7 @@
 - ncp 서버에 배포
 - 도메인 부여 및 연결
     - http://www.madagascar.kro.kr:3000/
-- WireFrame 작성
+- ui 설계
 
 ## 🤦‍♂️ Problem
 - gql prisma 문법이 익숙하지 않아 공부하기
