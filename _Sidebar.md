@@ -1,8 +1,8 @@
 ### Team Madagascar
 
-[Home](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki)
+[🏡 Home](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki)
 
-[개요](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger)
+[🚀 개요](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger)
 
 ----
 
@@ -82,6 +82,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/17(화) 회의록</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/18(수) 회의록</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY4-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/19(목) 회의록</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-Day6-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/21(토) 회의록</a> </li>
     </ul>
   </div>
 </details>
