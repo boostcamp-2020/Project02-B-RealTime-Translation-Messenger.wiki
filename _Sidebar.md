@@ -45,7 +45,7 @@
 
 ### 📃 Documents
 - [API 명세서]()
-- [DB 명세서]()
+- [DB 명세서](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Git Actions]()
 
 ----
