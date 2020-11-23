@@ -24,6 +24,7 @@ mutation {
       deleteUser(id: $id) // true
   }
 }
+
 // example
 mutation {
   deleteUser(id: 13)
@@ -82,6 +83,7 @@ mutation {
       createRoom(nickname: $nickname, avatar: $testAvatar, password: $password, lang: $lang)
   }
 }
+
 // example
 mutation {
   createRoom(nickname: "hiiii", avatar: "avatar", lang: "en")
@@ -95,6 +97,7 @@ mutation {
       enterRoom(nickname: $nickname, avatar: $testAvatar, password: $password, lang: $lang, code: $code)
   }
 }
+
 // example
 mutation {
   enterRoom(nickname: "test5", avatar: "hi_avatar", lang: "ko", code: "335976")
@@ -109,6 +112,7 @@ mutation {
       createMessage(text: $text, source: $source, nickname: $nickname, roomId: $roomId)
   }
 }
+
 // example
 mutation {
   createMessage(text: "hi", source: "ko", nickname: "yejin", roomId: 1)
