@@ -99,6 +99,18 @@
   </div>
 </details>
 
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">11/23(월) 회의록</a> </li>
+      <li> <a href="">11/24(화) 회의록</a> </li>
+      <li> <a href="">11/25(수) 회의록</a> </li>
+      <li> <a href="">11/26(목) 회의록</a> </li>
+    </ul>
+  </div>
+</details>
+
 ### 그룹 회고
 <div markdown="1">
    <ul>
