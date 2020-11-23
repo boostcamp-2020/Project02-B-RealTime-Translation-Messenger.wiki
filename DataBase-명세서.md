@@ -6,7 +6,8 @@
 
 ## ERD 다이어 그램
 
-![image](https://user-images.githubusercontent.com/68672528/99871157-a04be680-2c1b-11eb-91e1-169c94b32e8f.PNG)
+![Papago_ERD](https://user-images.githubusercontent.com/60081031/99948799-56026b00-2dbd-11eb-8c7b-e264a6c35d96.PNG)
+
 
 
 ## Schema SQL
