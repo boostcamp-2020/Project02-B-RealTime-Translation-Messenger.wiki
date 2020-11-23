@@ -12,7 +12,7 @@
 
 ## Schema SQL
 
-```sql=
+```sql
 CREATE TABLE `User` (
     `id` INT NOT NULL AUTO_INCREMENT,
     `nickname` VARCHAR(191) NOT NULL,
