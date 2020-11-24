@@ -86,7 +86,10 @@ mutation {
 
 // example
 mutation {
-  createRoom(nickname: "hiiii", avatar: "avatar", lang: "en")
+  createRoom(nickname: "yejin", avatar: "avatar", lang: "en") {
+    id
+    code
+  }
 }
 ```
 
@@ -116,5 +119,22 @@ mutation {
 // example
 mutation {
   createMessage(text: "hi", source: "ko", nickname: "yejin", roomId: 1)
+}
+```
+
+### room id값으로 채팅 목록 조회
+```
+{
+  allChatById(id: 1) {
+    id
+    text
+    source
+    user {
+      id
+      nickname
+      avatar
+      lang
+    }
+  }
 }
 ```
