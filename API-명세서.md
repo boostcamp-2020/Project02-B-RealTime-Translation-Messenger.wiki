@@ -143,3 +143,14 @@ mutation {
   }
 }
 ```
+
+### 실시간 채팅 조회
+```gql
+subscription {
+  newMessage {
+    id
+    text
+    source
+  }
+}
+```
