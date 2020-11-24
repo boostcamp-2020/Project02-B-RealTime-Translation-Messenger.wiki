@@ -123,7 +123,7 @@ mutation {
 ```
 
 ### room id값으로 채팅 목록 조회
-```
+```gql
 {
   allChatById(id: 1) {
     id
