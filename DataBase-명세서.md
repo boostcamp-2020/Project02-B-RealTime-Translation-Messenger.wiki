@@ -2,7 +2,7 @@
 
 ## 개요
 
-- MySQL
+### MySQL
 
 ## ERD 다이어 그램
 
