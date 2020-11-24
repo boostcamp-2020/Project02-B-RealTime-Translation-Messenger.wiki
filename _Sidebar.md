@@ -127,5 +127,20 @@
 ----
 
 ### 학습 정리
-- <a href="">🕸 WEB</a> </li>
-- <a href="">🍎 iOS</a> </li>
+<details>
+  <summary>🕸 WEB</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">GraphQL, Prisma, Apollo 소개</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>🍎 iOS</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href=""></a> </li>
+    </ul>
+  </div>
+</details>
