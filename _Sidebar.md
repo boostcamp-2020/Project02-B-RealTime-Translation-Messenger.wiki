@@ -131,7 +131,7 @@
   <summary>🕸 WEB</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">GraphQL, Prisma, Apollo 소개</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/GraphQL,-Prisma,-Apollo-%EC%86%8C%EA%B0%9C">GraphQL, Prisma, Apollo 소개</a> </li>
     </ul>
   </div>
 </details>
