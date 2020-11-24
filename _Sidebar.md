@@ -103,8 +103,8 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-DAY1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/23(월) 회의록</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-DAY2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11/24(화) 회의록</a> </li>
+      <li> <a href="">11/23(월) 회의록</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/24(화) 회의록</a> </li>
       <li> <a href="">11/25(수) 회의록</a> </li>
       <li> <a href="">11/26(목) 회의록</a> </li>
     </ul>
