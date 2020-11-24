@@ -1,6 +1,7 @@
 # 👻 User API
 ### 전체 유저 목록 조회
 ```gql
+# Write your query or mutation here
 {
   allUsers {
     id
@@ -12,6 +13,11 @@
       id
       avatar
       code
+    }
+    messages {
+      id
+      text
+      source
     }
   }
 }
