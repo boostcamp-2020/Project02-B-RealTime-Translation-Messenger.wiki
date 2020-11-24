@@ -1,8 +1,5 @@
-# DataBase 명세서
-
-## DataBase
-
-### MySQL
+# DataBase
+> ### MySQL
 
 ## ERD 다이어 그램
 
