@@ -35,7 +35,7 @@
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 주간 회고 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 1 | [11/16](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY1-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/17](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/18](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY3-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/19](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-DAY4-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 11/20 | [11/21](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-Day6-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [1주차 회고](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK1%5D-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0) |
-| 2 | 11/23 | [11/24](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 11/25 | 11/26 | 11/27 | 11/28 | []() |
+| 2 | 11/23 | [11/24](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/25](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-DAY3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/26 | 11/27 | 11/28 | []() |
 | 3 | 11/30 | 12/1 | 12/2 | 12/3 | 12/4 | 12/5 | []() |
 | 4 | 12/7 | 12/8 | 12/9 | 12/10 | 12/11 | 12/12 | []() |
 | 5 | 12/14 | 12/15 | 12/16 | 12/17 | 12/18 |  | []() |
