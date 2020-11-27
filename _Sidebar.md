@@ -114,7 +114,9 @@
 ### 피어세션
 <div markdown="1">
    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 2 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 2 Web 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
+">Week 2 iOS 피어세션</a> </li>
    </ul>
 </div>
 
