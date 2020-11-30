@@ -1,4 +1,6 @@
 # UI
+[UI in Figma](https://www.figma.com/file/kZkDelfqdWO5FUxTXhZBGq/PapagoTalk)
+
 ### Home
 ![image](https://user-images.githubusercontent.com/26537048/99865124-0c622680-2beb-11eb-8d66-205d63b39978.png)
 
