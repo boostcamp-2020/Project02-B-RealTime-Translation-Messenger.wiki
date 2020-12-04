@@ -11,20 +11,26 @@
 ## 논의한 내용
 - [react-otp-input](https://www.npmjs.com/package/react-otp-input)
     - 잘쓰겠습니닷 totp분들!🤩
+
 - GraphQL (이렇게 쓰는 거 맞나...)
     - 에러 핸들링이 어렵다고 한다 (모든 status가 200 아니면 400이라서)
     - B조는 200반환값 안에서 에러를 명시해주고 이를 처리하는 프론트엔드 로직을 처리할 예정
+
 - boostcamp 계정의 travis 크레딧이 끝남... 
     - 모든 부캠러가 같이 쓰다보니 바로 소진
     - 이제 빌드가 안 된다 ㅠㅠㅠㅠ
     - 뭐로 갈아타지...
+      - Github Action
+      - pm2
 - story book 좋음!
     - 아토믹 디자인할 시 같이 쓰기 좋음
     - storybook에서 제작하고 코드에 이식하면 됨
     - 컴포넌트 양이 많은 프로젝트에서 관리에 용이
+
 - Typescript + React
     - type이 너무 어렵다 ㅠㅠㅠ
     - props의 type 명시가 명확해야해서 어렵다
+    - history `location` 타입 문제 -> [해결방법](https://stackoverflow.com/questions/61668623/react-typescript-correct-type-for-uselocation-from-react-router-dom)
     - 집단지성으로 해결하면 좋다👍
 
 - Redis 사용 후기?
