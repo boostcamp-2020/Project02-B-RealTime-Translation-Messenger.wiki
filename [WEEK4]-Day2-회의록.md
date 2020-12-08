@@ -1,5 +1,6 @@
 # 12/08 회의록
 
+### 🕸 WEB
 1. 새로운 채팅 생성할때 source === target인 경우 채팅을 한개만 띄워주자
 
 ![채팅 예시](https://user-images.githubusercontent.com/59721541/101443744-7b68aa80-3961-11eb-8ed7-f7c04ae9ff08.png)
