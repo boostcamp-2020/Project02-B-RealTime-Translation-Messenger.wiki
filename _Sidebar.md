@@ -164,6 +164,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Week3-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 3 Web 피어세션</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK3%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 3 iOS 피어세션</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 4 Web 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 4 iOS 피어세션</a> </li>
    </ul>
 </div>
 
