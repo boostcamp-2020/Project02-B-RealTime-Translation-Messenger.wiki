@@ -109,7 +109,7 @@
   </div>
 </details>
 <details>
-  <summary><b>Week 4</b></summary>
+  <summary><b>Week 5</b></summary>
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK5%5D-DAY1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">12/14(월) 데일리 스크럼</a> </li>
