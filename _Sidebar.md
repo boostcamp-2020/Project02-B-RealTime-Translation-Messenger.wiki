@@ -166,17 +166,26 @@
   </div>
 </details>
 
+<details>
+  <summary><b>Week 5</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK5%5D-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D">12/14(화) 회의록</a> </li>
+    </ul>
+  </div>
+</details>
+
 
 ### 피어세션
 <div markdown="1">
    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 2 Web 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🕸 Week 2 Web 피어세션</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
-">Week 2 iOS 피어세션</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Week3-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 3 Web 피어세션</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK3%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 3 iOS 피어세션</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 4 Web 피어세션</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">Week 4 iOS 피어세션</a> </li>
+">🍎 Week 2 iOS 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Week3-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🕸 Week 3 Web 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK3%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🍎 Week 3 iOS 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-Web-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🕸 Week 4 Web 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK4%5D-iOS-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🍎 Week 4 iOS 피어세션</a> </li>
    </ul>
 </div>
 
