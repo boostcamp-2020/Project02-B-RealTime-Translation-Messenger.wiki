@@ -1,10 +1,11 @@
 ## Swift Code Style
 - [raywendlich Style Guide](https://github.com/raywenderlich/swift-style-guide#function-declarations)
-- SwiftLint 사용 (Swift Package Manager)
+- SwiftLint 사용
 
 ## 세부 사항
 
 ### Property
+- 최대한 의미가 명확하게 네이밍
 
 ### Function
 - Action Function
@@ -12,7 +13,7 @@
 - Closure
    - `() -> Void`
 - setting
-   - `configure` (~~set~~)
+   - `configure`
 - 함수의 인자가 긴 경우
 ```swift
 func collectionView(_ collectionView: UICollectionView, 
@@ -25,7 +26,7 @@ func collectionView(_ collectionView: UICollectionView,
 - Protocol 채택 시에는 extension 후 채택
 
 ### Protocol
-- Delegate
+- `Providing`
 
 ### 주석
 - `MARK: -` : 가독성을 위해 코드가 200줄 이상 등의 긴 ViewController에만 적용.
@@ -36,7 +37,6 @@ func collectionView(_ collectionView: UICollectionView,
 - Extension 파일 분리
     - 파일명은 extension된 '객체+' ( ex.`DateFormatter+`)
     - Common으로 따로 관리
-    - `///` 주석으로 간단한 설명
 
 - Struct / Class / Enum 모두 파일 분리
     - 하나의 파일에 여러개의 객체 줄이기 (nested 제외)
