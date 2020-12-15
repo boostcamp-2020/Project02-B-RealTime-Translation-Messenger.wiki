@@ -203,8 +203,8 @@
 ----
 
 ### Trouble Shooting
-- <a href="">🕸 WEB</a> </li>
-- <a href="">🍎 iOS</a> </li>
+- 🕸 WEB <a href=""></a> </li>
+- 🍎 iOS <a href=""></a> </li>
 
 ----
 
