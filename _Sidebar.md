@@ -199,6 +199,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK2%5D-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0">Week 2 주간 회고</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK3%5D-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0">Week 3 주간 회고</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWeek-4%5D-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0">Week 4 주간 회고</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/%5BWEEK-5%5D-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">Week 5 주간 회고</a> </li>
    </ul>
 </div>
 
