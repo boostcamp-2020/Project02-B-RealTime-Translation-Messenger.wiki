@@ -195,28 +195,10 @@
 
 ----
 
-### Trouble Shooting
-- 🕸 WEB <a href=""></a> </li>
-- 🍎 iOS <a href=""></a> </li>
-
-----
-
 ### 학습 정리
-<details>
-  <summary>🕸 WEB</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/GraphQL,-Prisma,-Apollo-%EC%86%8C%EA%B0%9C">GraphQL, Prisma, Apollo 소개</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Throttle%EA%B3%BC-Debounce-%EA%B0%9C%EB%85%90">Throttle과 Debounce</a> </li>
-    </ul>
-  </div>
-</details>
-
-<details>
-  <summary>🍎 iOS</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href=""></a> </li>
-    </ul>
-  </div>
-</details>
+<div markdown="1">
+  <ul>
+    <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/GraphQL,-Prisma,-Apollo-%EC%86%8C%EA%B0%9C">GraphQL, Prisma, Apollo 소개</a> </li>
+    <li> <a href="https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/Throttle%EA%B3%BC-Debounce-%EA%B0%9C%EB%85%90">Throttle과 Debounce</a> </li>
+  </ul>
+</div>
