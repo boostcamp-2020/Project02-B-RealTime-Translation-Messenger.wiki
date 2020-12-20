@@ -47,6 +47,8 @@
 - [API Query 명세서](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/API-GraphQL-Query-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [DataBase 명세서](https://github.com/boostcamp-2020/Project02-B-RealTime-Translation-Messenger/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
 
+----
+
 ### 데일리 스크럼
 <details>
   <summary><b>Week 1</b></summary>
